@@ -25,13 +25,13 @@
 |-------------|-----------|--------------------------------|
 | `id        `  | integer   | not null, primary key          |
 | `body      `  | text      | not null                       |
-| `post_owner_id`  | integer   | not null, indexed, foreign key |
+| `profile_user_id`  | integer   | not null, indexed, foreign key |
 | `post_author_id `  | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-+ index on `post_owner_id`, `post_author_id`
-+ both `post_owner_id` and `post_author_id` reference `Users`
++ index on `profile_user_id`, `post_author_id`
++ both `profile_user_id` and `post_author_id` reference `Users`
 + `Posts` will have many `Comments`
 + `Posts` will belong to `Users`
 

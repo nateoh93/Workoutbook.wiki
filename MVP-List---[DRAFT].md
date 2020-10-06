@@ -9,18 +9,21 @@ WorkoutBook, a Facebook clone, is a social media application that allows users t
 
 ### 3. Profiles (2 days)
   + Users can view their profile page which includes their information and picture.
-  + Users can view posts that they've created 
-  + Logged in users can edit existing chirps
+  + Users can view posts that they've created along with comments.
+  + Users can update their information.
+  + Users can view their friends' profile pages.
 
 ### 4. Friending (2 days)
-  + Logged in users can 'like' chirps
-  + The like count is displayed for each chirp
+  + Users can add friends.
+  + Users can remove friends.
 
-### 5. Comments/posting on each others' walls (1 day)
-  + Users have a private dashboard of other user's chirps
-  + Users have a public profile of their own chirps
+### 5. Posts / Comments (1 day)
+  + Users can create, edit, and delete posts.
+  + Users can create and delete comments on posts.
+  + Users can comment on a friend's post.
 
 ### 6. News Feed (1 day)
-  + Users can search for other users through text to see that user's profile
+  + Users will be directed to their newsfeed after logging in.
+  + Users will be able to see their friends' posts and comments.
 
 ### 7. Production README (0.5 days)

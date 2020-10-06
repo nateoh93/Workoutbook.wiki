@@ -5,7 +5,7 @@ Welcome To The WorkoutBook Wiki!
 WorkoutBook Live
 
 + [MVP List](https://github.com/nateoh93/WorkoutBook/wiki/MVP-List)
-+ Schema [placeholder]
++ [Schema](https://github.com/nateoh93/WorkoutBook/wiki/Schema)
 + Sample State [placeholder]
 + Frontend Routes And Components [placeholder]
 + Backend Routes [placeholder]

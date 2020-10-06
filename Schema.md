@@ -50,6 +50,7 @@
 + `post_id` references `Posts`
 + `Comments` will belong to `Posts`
 + `Comments` will belong to `Users`
++ `Comments` will be `dependent: destroy` on `Posts`
 
 ## `Friendships`
 | Column Name | Data Type | Details                        |

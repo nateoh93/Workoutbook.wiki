@@ -1,8 +1,8 @@
 WorkoutBook, a Facebook clone, is a social media application that allows users to connect with family and friends and share their workouts!
 
-### 1. Hosting on Heroku (0.5 days)
+### 1. Hosting On Heroku (0.5 days)
 
-### 2. New account creation, login, and guest/demo login (2 days)
+### 2. New Account Creation, Login, And Guest / Demo Login (2 days)
   + Users can sign up, sign in, log out.
   + Users can use a demo login to try the site.
   + Users can use certain features without logging in (viewing the newsfeed and profile page).

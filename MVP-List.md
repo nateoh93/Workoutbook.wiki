@@ -5,7 +5,7 @@ WorkoutBook, a Facebook clone, is a social media application that allows users t
 ### 2. New Account Creation, Login, And Guest / Demo Login (2 days)
   + Users can sign up, sign in, log out.
   + Users can use a demo login to try the site.
-  + Users can use certain features without logging in (viewing the newsfeed and profile page).
+  + Users can't use features without logging in.
 
 ### 3. Profiles (2 days)
   + Users can view their profile page which includes their information and picture.

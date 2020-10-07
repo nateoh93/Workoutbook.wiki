@@ -18,13 +18,13 @@ WorkoutBook, a Facebook clone, is a social media application that allows users t
   + Users can create and delete comments on posts.
   + Users can comment on a friend's post.
 
-### 5. Friending (2 days)
-  + Users can add friends.
-  + Users can remove friends.
-
-### 6. News Feed (2 days)
+### 5. News Feed (2 days)
   + Users will be directed to their newsfeed after logging in.
   + Users will be able to see their friends' posts and comments.
+
+### 6. Friending (2 days)
+  + Users can add friends.
+  + Users can remove friends.
 
 ### 7. Production README (0.5 days)
 

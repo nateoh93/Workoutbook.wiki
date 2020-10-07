@@ -27,3 +27,6 @@ WorkoutBook, a Facebook clone, is a social media application that allows users t
   + Users will be able to see their friends' posts and comments.
 
 ### 7. Production README (0.5 days)
+
+### 8. BONUS: Likes (2 days)
+  + Users can like and unlike posts / comments by themselves and friends.

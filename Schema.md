@@ -59,5 +59,13 @@
 + both `user1_id` and `user2_id` reference `users`
 
 ## `friend_requests`
-+ index on `[user1_id, user2_id]`, `unique: true`
-+ both `user1_id` and `user2_id` reference `users`
+| Column Name    | Data Type | Details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `requester_id` | integer   | not null, indexed, foreign key |
+| `requestee_id` | integer   | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
+
++ index on `[requester_id, requestee_id]`, `unique: true`
++ both `requester_id` and `requestee_id` reference `users`

@@ -55,7 +55,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-+ index on `[user1_id, user2_id]`, `unique: true`
++ index on `user1_id`, `user2_id`
 + both `user1_id` and `user2_id` reference `users`
 
 ## `friend_requests`

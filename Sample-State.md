@@ -11,6 +11,8 @@
         bio: "I like to squat!",
         city: "San Francisco",
         school: "Squat University",
+        profilePicUrl: "assets/profilepics/nate1.jpg",
+        coverPicUrl: "assets/coverpics/nate1.jpg"
       },
       2: {
         id: 2,
@@ -21,6 +23,8 @@
         bio: "I like to eat!",
         city: "San Francisco",
         school: "Snack University",
+        profilePicUrl: "assets/profilepics/alex1.jpg",
+        coverPicUrl: "assets/coverpics/alex1.jpg"
       },
       3: {
         id: 3,
@@ -31,14 +35,18 @@
         bio: "I like to do burpees!",
         city: "San Francisco",
         school: "Burpee University",
+        profilePicUrl: "assets/profilepics/ken1.jpg",
+        coverPicUrl: "assets/coverpics/ken1.jpg"
       }
     },
     posts: {
       11: {
         id: 11,
         body: "Do you like to squat?",
+        picUrl: "assets/coverpics/squat3.jpg",
         profileUserId: 2,
         postAuthorId: 1,
+        postPicUrl: "assets/coverpics/squat2.jpg"
       },
       15: {
         id: 15,
@@ -75,6 +83,18 @@
         likeableId: 26
       }
     },
+    friendships: {
+      54: {
+        id: 54,
+        user1Id: 2,
+        user2Id: 3
+      },
+      55: {
+        id: 55,
+        user1Id: 3,
+        user2Id: 2
+      }
+    },
     friendRequests: {
       31: {
         id: 31,
@@ -89,7 +109,8 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    modal: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],

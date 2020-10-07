@@ -69,3 +69,16 @@
 
 + index on `[requester_id, requestee_id]`, `unique: true`
 + both `requester_id` and `requestee_id` reference `users`
+
+## `likes`
+| Column Name     | Data Type | Details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `author_id`     | integer   | not null, indexed, foreign key |
+| `likeable_type` | string    | not null                       |
+| `likeable_id`   | integer   | not null, indexed, foreign key |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
+
++ index on `author_id`, `likeable_id`
++ both `likeable_type` and `likeable_id` reference `posts` or `comments`

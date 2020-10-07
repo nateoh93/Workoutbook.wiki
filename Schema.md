@@ -1,6 +1,6 @@
 # Database Schema
 
-## `Users`
+## `users`
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | `id             ` | integer   | not null, primary key     |
@@ -18,9 +18,9 @@
 | `updated_at     ` | datetime  | not null                  |
 
 + index on `email`, `session_token`, `unique: true`
-+ `Users` will have many `Posts`, `Comments`, `Friends`
++ `users` will have many `posts`, `comments`, `friends`
 
-## `Posts`
+## `posts`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | `id        `  | integer   | not null, primary key          |
@@ -31,11 +31,11 @@
 | `updated_at`  | datetime  | not null                       |
 
 + index on `profile_user_id`, `post_author_id`
-+ both `profile_user_id` and `post_author_id` reference `Users`
-+ `Posts` will have many `Comments`
-+ `Posts` will belong to `Users`
++ both `profile_user_id` and `post_author_id` reference `users`
++ `posts` will have many `comments`
++ `posts` will belong to `users`
 
-## `Comments`
+## `comments`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | `id        `  | integer   | not null, primary key          |
@@ -46,13 +46,13 @@
 | `updated_at`  | datetime  | not null                       |
 
 + index on `post_id`, `comment_author_id`
-+ `comment_author_id` references `Users`
-+ `post_id` references `Posts`
-+ `Comments` will belong to `Posts`
-+ `Comments` will belong to `Users`
-+ `Comments` will be `dependent: destroy` on `Posts`
++ `comment_author_id` references `users`
++ `post_id` references `posts`
++ `comments` will belong to `posts`
++ `comments` will belong to `users`
++ `comments` will be `dependent: destroy` on `posts`
 
-## `Friendships`
+## `friendships`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | `id        `  | integer   | not null, primary key          |
@@ -62,4 +62,4 @@
 | `updated_at`  | datetime  | not null                       |
 
 + index on `[user1_id, user2_id]`, `unique: true`
-+ both `user1_id` and `user2_id` reference `Users`
++ both `user1_id` and `user2_id` reference `users`

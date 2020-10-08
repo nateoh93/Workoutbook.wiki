@@ -19,16 +19,16 @@
 ### `posts`
 + `GET /api/users/:user_id/posts` - returns all posts of a user
 + `GET /api/users/:user_id/posts/:id` - returns a post of a user
-+ `POST /api/users/:user_id/posts` - creates a post of a user
-+ `PATCH /api/users/:user_id/posts/:id` - edits a post of a user
-+ `DELETE /api/users/:user_id/posts/:id` - removes a post of a user
++ `POST /api/posts` - creates a post
++ `PATCH /api/posts/:id` - edits a post
++ `DELETE /api/posts/:id` - removes a post
 
 ### `comments`
 + `GET /api/posts/:post_id/comments` - returns all comments of a post
 + `GET /api/posts/:post_id/comments/:id` - returns a comment of a post
-+ `POST /api/posts/:post_id/comments` - creates a comment of a post
-+ `PATCH /api/posts/:post_id/comments/:id` - edits a comment of a post
-+ `DELETE /api/posts/:post_id/comments/:id` - removes a comment of a post
++ `POST /api/comments` - creates a comment
++ `PATCH /api/comments/:id` - edits a comment
++ `DELETE /api/comments/:id` - removes a comment
 
 ### `likes`
 + `POST /api/posts/:post_id/likes` - like a post
@@ -37,5 +37,5 @@
 + `DELETE /api/comments/:comments_id/likes` - unlike a comment
 
 ### `friend_requests`
-+ `POST /api/user/:user_id/requests` - send a friend request
-+ `DELETE /api/user/:user_id/requests/:id` - delete a friend request
++ `POST /api/requests` - send a friend request
++ `DELETE /api/requests/:id` - delete a friend request

@@ -36,6 +36,10 @@
 + `POST /api/comments/:comments_id/likes` - like a comment
 + `DELETE /api/comments/:comments_id/likes` - unlike a comment
 
+### `friendships`
++ `GET /api/users/:user_id/friends/:id` - returns all friends of a user
++ `POST /api/users/:user_id/friends` - creates a new friendship
+
 ### `friend_requests`
 + `POST /api/requests` - send a friend request
 + `DELETE /api/requests/:id` - delete a friend request

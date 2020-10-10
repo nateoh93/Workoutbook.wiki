@@ -2,6 +2,7 @@
 + `Root`
   + `App`
     + `NavBar` - Displayed if user is logged in.
+    + `Modal` - Used for login / signup and post forms.
     + (Main Components)
 
 ### Main Components

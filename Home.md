@@ -1,8 +1,8 @@
-Welcome To The WorkoutBook Wiki!
+Welcome To The Workoutbook Wiki!
 
-# WorkoutBook Design Documents
+# Workoutbook Design Documents
 
-WorkoutBook Live
+[https://workoutbook-nate.herokuapp.com/#/](Workoutbook Live)
 
 + [MVP List](https://github.com/nateoh93/WorkoutBook/wiki/MVP-List)
 + [Schema](https://github.com/nateoh93/WorkoutBook/wiki/Schema)
